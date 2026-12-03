@@ -1,0 +1,16 @@
+{
+  "name": "circuit-group-plates",
+  "version": "1.0.0",
+  "title": "Plates in Circuit Group",
+  "author": "alstnrrj12",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.0",
+    "? SchallCircuitGroup21",
+    "? khaoscircuitrygroup",
+    "? textplates",
+    "? even-more-text-plates-2_0",
+    "? DisplayPlatesForked"
+  ],
+  "description": "Moves signage plates (Text Plates, Even More Text Plates, Display Plates) into the Circuit tab and renames it \"Circuit & Signs\". Needs Schall Circuit Group for 2.1 or QuingKhaos' Circuitry Group."
+}

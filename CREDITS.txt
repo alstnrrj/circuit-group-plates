@@ -1,0 +1,3 @@
+graphics/circuit-signs-group.png and thumbnail.png are composites of:
+- the "advanced-combinators" technology icon from Factorio's base game (c) Wube Software Ltd.;
+- the copper "A" text plate sprite from Text Plates by Earendel and gheift (GNU LGPLv3).
